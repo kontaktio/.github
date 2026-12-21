@@ -18,15 +18,21 @@
 
 <!-- Include information for any breaking changes in APIs, contracts, etc. -->
 
-## AI Assistance
+## AI Assistance Section
+<!-- Required by the Generative AI Use Policy, Appendix A.1 -->
 
-- [ ] No AI tools were used
-- [ ] Claude Code
-- [ ] Codex
-- [ ] Cursor
-- [ ] Other <!-- specify which -->
+1. Was Generative AI used to create or modify code in this PR? [ ] Yes [ ] No
+2. If Yes, which tool(s) and what did they contribute (e.g. initial draft of a function, generating test cases, refactoring)?
+   - [ ] Claude Code
+   - [ ] Cursor
+   - [ ] JetBrains AI
+   - [ ] Other approved tool: <!-- specify which; see the Approved AI Vendor List -->
 
-<!-- If AI was used, consider adding a note how it performed -->
+   <!-- Describe the contribution here. Optionally note how the tool performed. -->
+3. Data Security and IP Compliance Check:
+   - [ ] No D1 (Restricted) data was submitted to any AI tool.
+   - [ ] D2 (Confidential) source code, if used, was processed only in an Approved AI Tool that covers D2 (Generative AI Use Policy, Section 10).
+   - [ ] Output reviewed for security, licensing, and IP concerns.
 
 ## Checklist
 
